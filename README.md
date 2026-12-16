@@ -30,6 +30,21 @@ Ingenting sendes noe sted, ingenting lagres.
 
 De 12 modulene er: [moduloversikt kommer fra SPEC v0.2 — se `spec/`]
 
+## En nasjonal dugnad for IT-folk
+
+NAViger er en nasjonal dugnad. Systemet folk skal forstå, er bygd av det
+offentlige — veiviseren bygger vi sammen, frivillig, i det åpne.
+
+**Er du en erfaren utvikler? Da er dette invitasjonen til deg:**
+Se på koden. Si hva som er svakt. Ta tak i det som må bli bedre, og bli med
+videre. Prosjektet trenger teknisk tyngde — folk som har bygd ting før og
+vet hva som holder i drift. Det er plass til deg her, med reelt ansvar,
+ikke bare smårettinger i margen.
+
+Dugnaden gjelder også fagfolk, klarspråkfolk og testere — men akkurat nå
+roper vi først og fremst etter erfarne kodere som vil være med og bære
+dette teknisk.
+
 ## Vi ber om hjelp
 
 Dette er et felles prosjekt. Vi trenger:
