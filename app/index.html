@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>NAViger – POC 5</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header><p class="eyebrow">NAViger · POC 5</p><h1>Rettighetsveiviser</h1>
+    <p class="notice">Prototype. Faglig innhold er ikke godkjent.</p></header>
+  <main>
+    <section aria-labelledby="topics-title"><h2 id="topics-title">Velg tema</h2>
+      <div id="modules" class="modules"></div>
+    </section>
+    <section id="panel" class="panel" aria-live="polite" aria-labelledby="panel-title">
+      <h2 id="panel-title">Innhold under fagkontroll</h2>
+      <p>Det finnes ikke godkjent veiledningsinnhold i denne POC-en.</p>
+      <p>Ingen rettigheter, frister eller paragrafpåstander vises.</p>
+    </section>
+    <section class="panel" aria-labelledby="acute-title">
+      <h2 id="acute-title">Separat sti</h2>
+      <button id="show-acute" class="module" type="button" aria-expanded="false" aria-controls="acute-placeholder">Vis akuttsti-plassholder</button>
+      <div id="acute-placeholder" hidden data-content-status="not-approved">
+        <p>Plassholder · ikke faglig godkjent.</p>
+      </div>
+    </section>
+  </main>
+  <footer>POC 5 · Statisk prototype · Ingen data sendes eller lagres</footer>
+</body>
+</html>

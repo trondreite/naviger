@@ -1,0 +1,15 @@
+:root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #19242c; background: #f3f6f7; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 52rem; padding: 1.5rem; }
+header { padding: 1.5rem; background: #fff; border-radius: 1rem; border-top: .35rem solid #176b55; }
+.eyebrow { margin: 0; color: #176b55; font-weight: 700; }
+h1 { margin: .2rem 0 .5rem; }
+.notice { display: inline-block; margin: .5rem 0 0; padding: .35rem .7rem; background: #fff0c2; border-radius: .4rem; font-weight: 650; }
+main { display: grid; gap: 1.25rem; margin-top: 1.25rem; }
+.modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .75rem; }
+.module { min-height: 4rem; padding: 1rem; border: 1px solid #b7c6c8; border-radius: .75rem; background: #fff; color: inherit; text-align: left; font: inherit; font-weight: 700; cursor: pointer; }
+.module:hover, .module[aria-pressed="true"] { border-color: #176b55; outline: 2px solid #176b55; }
+.panel { padding: 1.25rem; background: #fff; border-radius: .75rem; border-left: .3rem solid #cf8a00; }
+.panel h2 { margin-top: 0; }
+footer { margin-top: 2rem; color: #47565b; font-size: .9rem; }
+:focus-visible { outline: 3px solid #176b55; outline-offset: 3px; }
