@@ -1,0 +1,90 @@
+# NAViger
+
+**Community purpose — Free for all users. Nonprofit i utgangspunktet.**
+NAViger er gratis for alle brukere, for alltid. Det er formålet: et fellesskaps­
+prosjekt, ikke et produkt med betalingsmur.
+
+Nonprofit betyr at formålet aldri er profitt på brukerne. Det betyr ikke at
+Reite Media jobber gratis for evig: Reite Media står fritt til å tjene til
+livets opphold og drift rundt NAViger — serverleie, vedlikehold, tilpasning,
+opplæring, støtte og tilskudd/donasjoner — så lenge selve NAViger forblir
+gratis for alle brukere. Se lisensen.
+
+> ⚠️ **Ikke faglig godkjent. Ikke bruk NAViger som råd om rettigheter ennå.**
+> Innholdet er under arbeid og venter på navngitt fagkontroll.
+
+NAViger skal hjelpe vanlige folk å forstå hva de har krav på, hva de må gjøre,
+og hvor de skal henvende seg — på klart norsk, uten at de må kunne forvaltnings­
+språket først.
+
+Publisert versjon er **statisk, offline og deterministisk — helt uten språkmodell
+(LLM)**. Det du får svar på, er det som står i det godkjente innholdet.
+Ingenting sendes noe sted, ingenting lagres.
+
+## Status
+
+- Strukturell POC er ferdig: 12 aktive moduler + akuttsti som plassholder
+  (kun identifikatorer, ingen nødtekst eller påstander).
+- Alt faginnhold er merket **ikke godkjent** og venter på fagkontroll.
+- 24 emner er bevisst parkert. Kjernen først.
+
+De 12 modulene er: [moduloversikt kommer fra SPEC v0.2 — se `spec/`]
+
+## Vi ber om hjelp
+
+Dette er et felles prosjekt. Vi trenger:
+
+1. **Fagkontroll** — NAV, trygderett, sosialhjelp, gjeld, bolig.
+   Faglige innspill må ha kilde. «Ingen kilde = ingen påstand.»
+2. **Klarspråk** — norsk som folk i en vanskelig situasjon faktisk forstår.
+3. **Tilgjengelighet** — testing på ekte enheter, med ekte hindringer.
+4. **Kodegjennomgang** — kontroller gjerne selv at publisert versjon er
+   offline og uten LLM-kall. Testene i `app/test.mjs` sjekker det samme.
+
+Slik bidrar du: se [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Den nordiske modellen — også for nabolandene
+
+NAViger bygger på den nordiske velferdsmodellen. Rettighetsjungelen er
+forskjellig fra land til land, men problemet er det samme i Sverige, Danmark,
+Finland og Island: folk må forstå systemet for å få det de har krav på.
+
+Derfor: tilpasninger til andre nordiske land er velkomne — som egne
+landmoduler **her i dette repoet**, med lokal fagkontroll i hvert land,
+under samme lisens og samme styring. Slik åpner prosjektet for bidragsytere
+i hele Norden, uten at det splittes opp i hvert sitt løp. Skal en tilpasning
+likevel drives et annet sted, krever det skriftlig avtale (se lisensen).
+
+## Streng kontroll på viderebruk — med vilje
+
+NAViger er kildeåpent for innsyn og bidrag, men koden og innholdet kan
+**ikke** tas og drives videre som eget prosjekt uten skriftlig avtale med
+Reite Media. Dette er noe vi skal løse **sammen**, ikke hver for oss.
+
+Se [LICENSE.md](LICENSE.md) — den er kort og skrevet på vanlig norsk.
+
+## Bygg og test
+
+Appen er ren HTML/CSS/JavaScript uten byggesteg og uten avhengigheter.
+Åpne `app/index.html` i en nettleser, eller kjør testene:
+
+```bash
+cd app
+node test.mjs
+```
+
+## Struktur
+
+- `app/` — POC-koden
+- `innhold/` — moduler og akuttstier (kun godkjent korpus legges her)
+- `spec/` — spesifikasjon og vedtak
+- `docs/` — rapporter og veiledning
+
+## Personvern
+
+Aldri legg inn ekte saker, navn, fødselsnumre eller andre personopplysninger
+i issues, pull requests eller kode. Kun syntetiske eksempler.
+
+---
+
+Et prosjekt fra Reite Media, Oslo. Norsk bokmål i alt.

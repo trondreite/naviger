@@ -1,0 +1,9 @@
+# Alt krever godkjenning fra Reite Media.
+# Fagtekster og akuttstier krever i tillegg navngitt fagkontrollør — se CONTRIBUTING.md.
+
+* @trondreite
+
+/innhold/ @trondreite
+/app/acute-route.js @trondreite
+/spec/ @trondreite
+LICENSE.md @trondreite
