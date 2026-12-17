@@ -1,6 +1,7 @@
 # Spesifikasjon
 
-Her legges SPEC v0.2 og eiervedtakene for NAViger ved publisering.
+[SPEC.md](SPEC.md) er den offentlige spesifikasjonen for NAViger —
+produktkrav, omfang, fagkontrollport og akseptanse, på norsk.
 
 Styrende premisser (vedtatt 12.12.2026, bekreftet 16.12.2026):
 - Publisert versjon: statisk, offline, deterministisk, uten LLM
