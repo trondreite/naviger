@@ -21,6 +21,18 @@ Publisert versjon er **statisk, offline og deterministisk — helt uten språkmo
 (LLM)**. Det du får svar på, er det som står i det godkjente innholdet.
 Ingenting sendes noe sted, ingenting lagres.
 
+## Hvorfor NAViger finnes
+
+Det offentlige har blitt så stort at man må være skikkelig frisk for å være syk.
+Ikke de som jobber i etatene engang vet hvilke regler som gjelder til enhver tid.
+
+NAViger skal primært være til for å hjelpe brukerne — men også kunne være et
+kvalitetssikret oppslagsverk for ansatte i etatene selv.
+
+KI skal hjelpe med å holde den oppdatert. Men det er i verkstedet, ikke i
+produktet: **ingen LLM er i bruk i NAViger.** Svarene du får er godkjent
+innhold med kilder, ikke noe en modell har funnet på.
+
 ## Status
 
 - Strukturell POC er ferdig: 12 aktive moduler + akuttsti som plassholder
