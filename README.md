@@ -17,9 +17,12 @@ NAViger skal hjelpe vanlige folk å forstå hva de har krav på, hva de må gjø
 og hvor de skal henvende seg — på klart norsk, uten at de må kunne forvaltnings­
 språket først.
 
-Publisert versjon er **statisk, offline og deterministisk — helt uten språkmodell
-(LLM)**. Det du får svar på, er det som står i det godkjente innholdet.
-Ingenting sendes noe sted, ingenting lagres.
+Publisert versjon er **web — statisk, offline etter første last og
+deterministisk — helt uten språkmodell (LLM)**. Ikke en separat app:
+ingen installasjon, ingen konto, bare en lenke. En app er i så fall
+bare en innpakning rundt den samme weben. Det du får svar på, er det
+som står i det godkjente innholdet. Ingenting sendes noe sted,
+ingenting lagres. Se `spec/SPEC.md` v0.3 (18.12.2026).
 
 ## Hvorfor NAViger finnes
 
@@ -40,7 +43,7 @@ innhold med kilder, ikke noe en modell har funnet på.
 - Alt faginnhold er merket **ikke godkjent** og venter på fagkontroll.
 - 24 emner er bevisst parkert. Kjernen først.
 
-De 12 modulene er: [moduloversikt kommer fra SPEC v0.2 — se `spec/`]
+De 12 modulene er listet i SPEC v0.3 — se `spec/`.
 
 ## En nasjonal dugnad for IT-folk
 
@@ -92,8 +95,10 @@ Se [LICENSE.md](LICENSE.md) — den er kort og skrevet på vanlig norsk.
 
 ## Bygg og test
 
-Appen er ren HTML/CSS/JavaScript uten byggesteg og uten avhengigheter.
-Åpne `app/index.html` i en nettleser, eller kjør testene:
+NAViger er et statisk nettsted i ren HTML/CSS/JavaScript, uten
+byggesteg og uten avhengigheter. POC-koden ligger foreløpig i `app/`
+og flyttes til `web/` etter SPEC v0.3. Åpne `app/index.html` i en
+nettleser, eller kjør testene:
 
 ```bash
 cd app
@@ -102,9 +107,9 @@ node test.mjs
 
 ## Struktur
 
-- `app/` — POC-koden
+- `app/` — POC-koden (målstruktur etter v0.3: `web/`)
 - `innhold/` — moduler og akuttstier (kun godkjent korpus legges her)
-- `spec/` — spesifikasjon og vedtak
+- `spec/` — spesifikasjon og vedtak (gjeldende: SPEC v0.3 WEB)
 - `docs/` — rapporter og veiledning
 
 ## Personvern
